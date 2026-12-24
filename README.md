@@ -10,6 +10,16 @@ A local connection carries the transfer; the browser pairing page may require ac
 
 If the code is missing or expired, refresh the page. If pairing still fails, check the local network and app version. See https://www.ushareit.com/help/webshare-troubleshooting/ for the relevant symptom.
 
+## When a local address times out
+
+An address such as `192.168.43.1:2999` is an example, not a public website or a universal address. Keep the SHAREit session open and use the exact address currently shown by the app, including the colon and port.
+
+Check that the phone and computer are on the same local network or the intended phone hotspot. Guest or client isolation can prevent devices from reaching one another. If a VPN or proxy is active, check whether it interferes with local routing.
+
+If the session has ended, restart the connection flow and use the newly displayed address. Where QR pairing is available, refresh the WebShare page if its live code has expired, then follow the app prompts.
+
+These checks are based on linked documentation, not hands-on testing in this repository. See the SHAREit WebShare troubleshooting page above for symptoms and further checks.
+
 ## Illustrated guides
 
 Phone to PC or Mac: https://www.shareit.info/guides/pc-mac-transfer/
