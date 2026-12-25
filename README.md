@@ -41,3 +41,11 @@ View and extract ZIP, RAR and 7Z: https://www.shareit.info/guides/zip-rar-extrac
 Before deleting files, review the selection and back up what you need. Duplicate-file deletion can bypass the recycle bin.
 
 RAR and 7Z extraction may require a plugin; see the relevant guide.
+
+## Android Package Info & Compatibility Reference
+
+Before installing an APK, check the source, package identity, version, Android requirements and signer using information from a trusted source. Do not bypass browser or device security warnings.
+
+The SHAREit APK Archive’s [package information page](https://www.shareitapk.download/shareit/apk-info/) displays package names, version codes, SHA-256 digests, signer fingerprints and a permissions summary. Its [version history](https://www.shareitapk.download/shareit/versions/) lists dates, sizes, minimum Android levels and checksums.
+
+These are values reported by those pages; this repository has not independently verified the packages or the displayed signer and digest values. A matching checksum shows that bytes match a reference, but does not by itself establish that the reference or package is trustworthy. Prefer a verified vendor or trusted store source and check current compatibility before changing versions.
